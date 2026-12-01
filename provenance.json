@@ -1,22 +1,13 @@
 {
  "schemaVersion": 2,
- "sourceSha": "ae597072a0737f00c8629880dfe50470001feb0b",
- "dirty": true,
- "dirtyFiles": [
-  "docs/research/2026-11-20-vocarider-gameplay-pivot-plan.md",
-  "output/",
-  "tools/research/2026-10-14-journey-review/r1-agy.run.log",
-  "tools/research/2026-10-14-journey-review/r1-grok.err",
-  "tools/research/2026-10-14-journey-review/r1-luna.run.log",
-  "tools/research/2026-10-14-journey-review/r2-agy.run.log",
-  "tools/research/2026-10-14-journey-review/r2-grok.err",
-  "tools/research/2026-10-14-journey-review/r2-luna.run.log"
- ],
- "builtAt": "2026-11-27T03:06:20.998Z",
+ "sourceSha": "98ca08f5357bc2b737da4182416f0290ebc00722",
+ "dirty": false,
+ "dirtyFiles": [],
+ "builtAt": "2026-12-01T09:43:49.382Z",
  "bundles": [
-  "bundle/index-YKxOc0JO.js",
+  "bundle/index-Cb4c2kmL.js",
   "bundle/three-P4n13O-o.js",
-  "bundle/index-B1XCuiuQ.css"
+  "bundle/index-DgL6DBCq.css"
  ],
  "files": {
   "assets/acc/anklet.glb": "0b536da5d9afb245b76cff76e6a8ed40ddd0dfc178a40e671a8893519df71fc2",
@@ -1716,8 +1707,8 @@
   "assets/veh_sled.glb": "a56c9b6c89a2dbca8c6b7821f1121024466cf3ba4c6899b33d169b905e57683c",
   "assets/veh_surf.glb": "8966f9a1de8e962b81d5356bc1d80fa7366cef9b1edb9f02a8435d4c38f2921f",
   "assets/veh_tube.glb": "b97487033f199bac190384bff5239fc9738e0d3542ba72201f814c914057b499",
-  "bundle/index-B1XCuiuQ.css": "21f3024461d3d019e91ae5e51f41b43a8f52b873fa1f8f352c90539bb5969ed1",
-  "bundle/index-YKxOc0JO.js": "9f6193c8b2cb5137d4cb024eeb1ed020e18f702d587b57d24b70f1fb0fc72318",
+  "bundle/index-Cb4c2kmL.js": "d6f9ce6dc18d1f775e36fe0c499260ee134aa1934719b9aaf81f452e44016e7d",
+  "bundle/index-DgL6DBCq.css": "5b7be9583a5f1aa7b9f717cdcead09893adde84aa6ff9cfc9bb3253048509424",
   "bundle/logo_mark_128-DWGX3jxn.png": "b63966e24abf925a5eb7e764a72b960ad37e75b48f9abf34ce59c622779838ad",
   "bundle/medal_3_224-xuZQe4BR.png": "c3626c54abfc9812186863f5dcd31e05392eb766511538d90976b4ebb86ca40c",
   "bundle/stage_bg_aquarium-14N365vU.jpg": "a56be41e8a33dfbec564d75bb2aeab72e48a0a7c81a4eecac88416bd4c35df73",
@@ -1744,10 +1735,10 @@
   "bundle/theme_card_park-BwvLLPTR.jpg": "3b78ef89d5fe5bbc98f1711f8e4cd838bb7cc583eff3cb73280a19652ef86646",
   "bundle/theme_card_seoul-Cb-A5abI.jpg": "1df66381f588183c3a3cac2be40f34a4517252ef8787eef98ae85c6afe4a23d4",
   "bundle/three-P4n13O-o.js": "8f72515d6911ad691e037a3be9627be8a5443b740b75a1d3e3b69779cb26a877",
-  "index.html": "d12635b1829374f7869584249c73e62a5bc0731d5b681dd75c43a2a38f38b86a",
+  "index.html": "f3b97c20625fe812191fc725b0c1373ec6fe7070733f1bd39d2a980c3e05a5f7",
   "legal/account-deletion.html": "74bf0c6190697e891669669888e8feb6ff04e9ffaf92608aff4a33a55cf08341",
   "legal/privacy.html": "b33ac25c8b8941a4af6d969ead0a60156493323e88267c6532904270046bc4ef",
-  "sw.js": "b4f68781901e7e1b7498c88ff8ab40817c0f348f2c7ac4885f6f1a19b50eef08",
+  "sw.js": "f04e754572efd777142ae2a372371438c5b9afbba886c07a78a69ccbe0b3d8d3",
   "tools/assets/props-manifest.json": "ad3317b45ce8969e110335294a56e89d1c4d3bcadc3d96a94c9bfad6859cbba7"
  },
  "assetCount": 1697,
