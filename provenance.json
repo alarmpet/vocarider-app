@@ -1,11 +1,11 @@
 {
  "schemaVersion": 2,
- "sourceSha": "ce80755891288cbc3aea664906aa8afac73d876d",
+ "sourceSha": "2ca04e9e3b4e9530c382bb208caf365ee9d09017",
  "dirty": false,
  "dirtyFiles": [],
- "builtAt": "2026-12-11T11:19:12.116Z",
+ "builtAt": "2026-12-11T19:15:54.750Z",
  "bundles": [
-  "bundle/index-Bz8cKVb-.js",
+  "bundle/index-edI8wZ1c.js",
   "bundle/three-Bruy81ZC.js",
   "bundle/index-RcA-lE7N.css"
  ],
@@ -1765,8 +1765,8 @@
   "assets/vista/seoul-mid.webp": "4b6f40b2c442dbea81c63aec1e5f92546a9111208b84bccf85fd2944b0681d19",
   "assets/vista/seoul-peak.webp": "d6e0a38e93f15fc6fa9108a1f548d34fa3546205c345621aa1230f70ea04636f",
   "bundle/adventure-BlUCmh4f.webp": "2d330289bbf328bfefb45b74f8ca21acb9d9c3ffa5a73e34f3c233ccf3168c1f",
-  "bundle/farm-scene-BE91-2iG.js": "306c6a1b8686783c441d54f38a5e3148e872e115028271a1e7b1cc8c4eb7a72e",
-  "bundle/index-Bz8cKVb-.js": "91d365c31fb55b0202e8406a9b9da3d468841430f7c990dad0b4173dca021c1b",
+  "bundle/farm-scene-mcNY-7xW.js": "3043c48156aba0aa366f7de765a47d8de41dd3a31326b909cfc7f36ac19ee747",
+  "bundle/index-edI8wZ1c.js": "d9f990454c72a1decd97eae46b45f296e35098514e36ad38755694a7d07333a7",
   "bundle/index-RcA-lE7N.css": "702bb70d2e48145b5d1376e2b9dd323f4bd3d90cc80743bf8c9589a598ee8bab",
   "bundle/lobby-BWqFG72L.webp": "acc9327ddb3a11107b866c588a2a6afcd0c3ae5bdedba6facb6e22d60c518a07",
   "bundle/logo_mark_128-DWGX3jxn.png": "b63966e24abf925a5eb7e764a72b960ad37e75b48f9abf34ce59c622779838ad",
@@ -1798,10 +1798,10 @@
   "bundle/theme_card_seoul-Cb-A5abI.jpg": "1df66381f588183c3a3cac2be40f34a4517252ef8787eef98ae85c6afe4a23d4",
   "bundle/three-Bruy81ZC.js": "60e047828917a91bb6ab5ca90c2e21e3bffeca30aff96123d78e321375ef4cf5",
   "bundle/vocab-B9gXhrlK.webp": "cae4a606b914846a2ef7f145c6c958d9575d193e27edbe4bb6e4b58b450881fa",
-  "index.html": "70143891f9c2489d2f28f3138b61c11046031f5e55178b353d4ab0d4483f1f53",
+  "index.html": "ca2986c625fdd3a96e2d90d9f760292a2adfa93d22aafe759fba904973d323ab",
   "legal/account-deletion.html": "74bf0c6190697e891669669888e8feb6ff04e9ffaf92608aff4a33a55cf08341",
   "legal/privacy.html": "b33ac25c8b8941a4af6d969ead0a60156493323e88267c6532904270046bc4ef",
-  "sw.js": "410cdcf6716f8ea65f796bdafd22505a55cdae2ee00bfc0cec62e48bf139d23e",
+  "sw.js": "1b9bc60d0bcd39839f0a74f898e8fcbb230aea408f6ba75cd2cec8f21a4686ff",
   "tools/assets/props-manifest.json": "ad3317b45ce8969e110335294a56e89d1c4d3bcadc3d96a94c9bfad6859cbba7"
  },
  "assetCount": 1754,
