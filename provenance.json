@@ -1,13 +1,13 @@
 {
  "schemaVersion": 2,
- "sourceSha": "0e178ef798fa10a59b7d3d8852b126b44b3bad9c",
+ "sourceSha": "944db963f5db4560b2572c0398830aff8c8e36a5",
  "dirty": false,
  "dirtyFiles": [],
- "builtAt": "2026-12-12T18:59:43.125Z",
+ "builtAt": "2026-12-13T14:28:18.124Z",
  "bundles": [
-  "bundle/index-DW_Ff7hb.js",
-  "bundle/three-Bruy81ZC.js",
-  "bundle/index-RcA-lE7N.css"
+  "bundle/index-CXBi271c.js",
+  "bundle/three-BYiR0kRf.js",
+  "bundle/index-DVIUCDn4.css"
  ],
  "files": {
   "assets/acc/anklet.glb": "0b536da5d9afb245b76cff76e6a8ed40ddd0dfc178a40e671a8893519df71fc2",
@@ -1765,9 +1765,9 @@
   "assets/vista/seoul-mid.webp": "4b6f40b2c442dbea81c63aec1e5f92546a9111208b84bccf85fd2944b0681d19",
   "assets/vista/seoul-peak.webp": "d6e0a38e93f15fc6fa9108a1f548d34fa3546205c345621aa1230f70ea04636f",
   "bundle/adventure-BlUCmh4f.webp": "2d330289bbf328bfefb45b74f8ca21acb9d9c3ffa5a73e34f3c233ccf3168c1f",
-  "bundle/farm-scene-ChVmE0gE.js": "8b9a3f184c62359be42fb59b55f4b700adca71e00fac27232c339b8ef9b32647",
-  "bundle/index-DW_Ff7hb.js": "b1119a55b6f408ce711d01113c05be6fd43edd1421f55980674651737bc57be3",
-  "bundle/index-RcA-lE7N.css": "702bb70d2e48145b5d1376e2b9dd323f4bd3d90cc80743bf8c9589a598ee8bab",
+  "bundle/farm-scene-B378l7SR.js": "26aa5fdd3314eb32914185c562b9ac8cde7ed520f5a56448aff9053cc8c841ca",
+  "bundle/index-CXBi271c.js": "2288b74b98d5aa06548d6784881e63ea8f6bf6f5955a1d8fbeb6c1cb51eba5f1",
+  "bundle/index-DVIUCDn4.css": "0c17cc1ad1956bd75e54c53bc5727fee83f45ff235675ef67a47b2a12b637cbe",
   "bundle/lobby-BWqFG72L.webp": "acc9327ddb3a11107b866c588a2a6afcd0c3ae5bdedba6facb6e22d60c518a07",
   "bundle/logo_mark_128-DWGX3jxn.png": "b63966e24abf925a5eb7e764a72b960ad37e75b48f9abf34ce59c622779838ad",
   "bundle/medal_3_224-xuZQe4BR.png": "c3626c54abfc9812186863f5dcd31e05392eb766511538d90976b4ebb86ca40c",
@@ -1796,12 +1796,12 @@
   "bundle/theme_card_nyc-D8MCf_q6.jpg": "d904f42f3c8a61085333eca17f0c80f643a2497a484d3c056ae0d026d9e91b47",
   "bundle/theme_card_park-BwvLLPTR.jpg": "3b78ef89d5fe5bbc98f1711f8e4cd838bb7cc583eff3cb73280a19652ef86646",
   "bundle/theme_card_seoul-Cb-A5abI.jpg": "1df66381f588183c3a3cac2be40f34a4517252ef8787eef98ae85c6afe4a23d4",
-  "bundle/three-Bruy81ZC.js": "60e047828917a91bb6ab5ca90c2e21e3bffeca30aff96123d78e321375ef4cf5",
+  "bundle/three-BYiR0kRf.js": "91a781025fb7d558b41433ce1ac982f49ff158a66f9af6bbcba58303133e0090",
   "bundle/vocab-B9gXhrlK.webp": "cae4a606b914846a2ef7f145c6c958d9575d193e27edbe4bb6e4b58b450881fa",
-  "index.html": "e803afa4a02a198562d6e70fa0b8ef2e2fc63782c248a312f2424aef8a5cac5d",
+  "index.html": "15fb7b01afbd49ffaf44854b58d8bab26697a6ecaba7bb3208e483193c98e2ba",
   "legal/account-deletion.html": "74bf0c6190697e891669669888e8feb6ff04e9ffaf92608aff4a33a55cf08341",
   "legal/privacy.html": "b33ac25c8b8941a4af6d969ead0a60156493323e88267c6532904270046bc4ef",
-  "sw.js": "16feaab19e5d97fe5dc92c1612022cc239e292120ae37ce907407c34aa3476fa",
+  "sw.js": "4fecafd80cf762c7d935dc4f549f2868c0902c262dc4d170b325732fddf5c451",
   "tools/assets/props-manifest.json": "ad3317b45ce8969e110335294a56e89d1c4d3bcadc3d96a94c9bfad6859cbba7"
  },
  "assetCount": 1754,
