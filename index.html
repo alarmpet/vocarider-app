@@ -29,9 +29,9 @@
     }
   }
   </script>
-  <script type="module" crossorigin src="./bundle/index-CkLEd07C.js"></script>
-  <link rel="modulepreload" crossorigin href="./bundle/three-DzDb7GxM.js">
-  <link rel="stylesheet" crossorigin href="./bundle/index-Bk5_lbjj.css">
+  <script type="module" crossorigin src="./bundle/index-BimPDp3X.js"></script>
+  <link rel="modulepreload" crossorigin href="./bundle/three-azDVdMKC.js">
+  <link rel="stylesheet" crossorigin href="./bundle/index-B8KJ2RWQ.css">
 </head>
 <body>
   <div id="game-container">
@@ -511,6 +511,12 @@
             <button class="land-mode-btn" data-land="on">↔️ 눕히면 가로<span class="sound-sub">양손 · 간판 글자 1.5배 · 터치 레이스는 오른손 정답</span></button>
           </div>
           <p class="setup-hint">‘눕히면 가로’를 골라도 폰을 세우면 세로 화면 그대로입니다. 회전 잠금을 켜 두었다면 풀어 주세요.</p>
+          <label class="section-title">🚀 속도 조절 <small>(실험)</small></label>
+          <div class="sound-mode-grid">
+            <button class="shift-mode-btn" data-shift="off">🏁 자동<span class="sound-sub">지금 그대로 · 맞히면 빨라져요</span></button>
+            <button class="shift-mode-btn" data-shift="on">🕹️ 내가 조절<span class="sound-sub">위로 톡 빠르게 · 아래로 톡 느리게</span></button>
+          </div>
+          <p class="setup-hint">‘내가 조절’은 고른 속도에서 한 단 위·아래까지 바꿀 수 있어요. 맞혀도 저절로 빨라지지 않고 틀려도 느려지지 않아요. 정답 2개마다 니트로 1칸이 차요. 이 판의 기록은 최고 기록과 랭킹에 들어가지 않아요.</p>
           <p class="setup-hint">조이스틱은 주행 중 항상 보이고, 화면 하단 어디를 눌러도 그 자리에서 조향됩니다. 좌우 버튼·키보드는 항상 함께 동작해요. 기울기는 센서가 있는 폰 전용(iOS 는 권한 요청).</p>
 
           <label class="section-title">⏱️ 게이트 판단 시간</label>
@@ -810,6 +816,7 @@
           <span class="victory-trophy-icon">🏆</span>
           <h2 id="victory-title">완주했어요!</h2>
           <p class="modal-sub" id="victory-sub">5개 단어 챌린지를 멋지게 완주했습니다!</p>
+          <p class="fail-unlock-note hidden" id="victory-unlock-note"></p>   <!-- 🛍️ 첫 완주의 상점 열림 안내 — 떠다니는 글자가 카드의 단어 위에 겹쳤다(2026-12-22) -->
         </div>
         <div class="v-climax hidden" id="v-climax" aria-live="polite"></div>   <!-- 🏁 익힌 단어 3개 + 내 친구 (L1 · src/race/victory-climax.js) -->
 
